@@ -1,0 +1,88 @@
+{
+  "scheme_name": "Healthcare & Pension Schemes",
+  "description": "Health insurance and pension eligibility for Maharashtra's informal sector workers",
+  "schemes": {
+    "pmjay": {
+      "name": "Pradhan Mantri Jan Arogya Yojana (Ayushman Bharat)",
+      "name_hi": "Ayushman Bharat - PM Jan Arogya Yojana",
+      "coverage": "Rs 5 lakh per family per year for hospitalization",
+      "eligibility": [
+        "Families listed in SECC 2011 database",
+        "D1 to D7 deprivation criteria in rural areas",
+        "Specific occupational categories in urban areas",
+        "No age or family size limit"
+      ],
+      "documents": ["Aadhaar Card", "Ration Card or SECC letter", "Any government ID"],
+      "how_to_check": "Call 14555 or visit pmjay.gov.in with Aadhaar number",
+      "helpline": "14555",
+      "hospitals": "Empanelled government and private hospitals"
+    },
+    "mahatma_phule": {
+      "name": "Mahatma Jyotirao Phule Jan Arogya Yojana (MJPJAY)",
+      "name_hi": "Mahatma Phule Jan Arogya Yojana",
+      "coverage": "Rs 1.5 lakh per family per year (Rs 2.5 lakh for kidney transplant)",
+      "eligibility": [
+        "Yellow or Orange ration card holder",
+        "Annual income less than Rs 1 lakh",
+        "Resident of Maharashtra"
+      ],
+      "documents": ["Ration Card (Yellow/Orange)", "Aadhaar Card", "Income Certificate"],
+      "how_to_check": "Call 155388 or visit jeevandayee.gov.in",
+      "helpline": "155388",
+      "covered_diseases": "971 surgeries + 121 follow-up procedures"
+    },
+    "pm_shram_yogi": {
+      "name": "PM Shram Yogi Mandhan (Pension)",
+      "name_hi": "PM Shram Yogi Mandhan Pension",
+      "benefit": "Rs 3000 per month pension after age 60",
+      "eligibility": [
+        "Unorganized worker aged 18-40",
+        "Monthly income less than Rs 15,000",
+        "Not member of EPFO/ESIC/NPS",
+        "Must have savings bank account and Aadhaar"
+      ],
+      "contribution": {
+        "age_18": "Rs 55 per month",
+        "age_25": "Rs 80 per month",
+        "age_30": "Rs 105 per month",
+        "age_35": "Rs 150 per month",
+        "age_40": "Rs 200 per month"
+      },
+      "documents": ["Aadhaar Card", "Savings Bank Account", "Mobile Number"],
+      "helpline": "1800-267-6888",
+      "registration": "Visit nearest CSC or register via Maandhan portal"
+    },
+    "widow_pension": {
+      "name": "Sanjay Gandhi Niradhar Anudan Yojana",
+      "name_hi": "Sanjay Gandhi Niradhar Pension",
+      "benefit": "Rs 1000-1500 per month",
+      "eligibility": [
+        "Widow / Destitute woman",
+        "Orphan below 25 years",
+        "Disabled person (40%+ disability)",
+        "Annual family income less than Rs 21,000",
+        "Resident of Maharashtra"
+      ],
+      "documents": ["Aadhaar Card", "Death Certificate of spouse (for widow)", "Income Certificate", "Domicile Certificate", "Bank Passbook"],
+      "helpline": "Social Welfare Department - District Office",
+      "registration": "Apply at Taluka/District Social Welfare Office or online at aaplesarkar.mahaonline.gov.in"
+    },
+    "old_age_pension": {
+      "name": "Indira Gandhi National Old Age Pension (IGNOAPS)",
+      "name_hi": "Indira Gandhi Rashtriya Vridhavastha Pension",
+      "benefit": "Rs 200 per month (Central) + Rs 400 per month (State) = Rs 600 per month",
+      "eligibility": [
+        "Age 65 years or above",
+        "Below Poverty Line (BPL) family",
+        "Resident of Maharashtra"
+      ],
+      "documents": ["Aadhaar Card", "Age Proof", "BPL Certificate", "Bank Passbook"],
+      "helpline": "District Social Welfare Office",
+      "registration": "Apply at Gram Panchayat (rural) or Municipal Office (urban)"
+    }
+  },
+  "compliance_notice_template": {
+    "subject": "Non-Compliance Notice - Healthcare Scheme Entitlement",
+    "body_template": "To, The Medical Superintendent / Hospital Administrator, {hospital_name}. This is to inform you that {complainant_name}, holding {scheme_name} card (ID: {card_id}), was denied treatment / charged illegally on {date}. Under the scheme guidelines, the patient is entitled to cashless treatment. This constitutes a violation of scheme norms. Immediate action is requested. Contact: {phone_number}. Case ID: {case_id}."
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "scheme_name": "Slum Rehabilitation Authority (SRA)",
+  "description": "Housing rights and rehabilitation for slum dwellers in Maharashtra",
+  "eligibility": {
+    "criteria": [
+      "Must be a resident of a notified slum area",
+      "Must have proof of residence before 01-01-2000 cutoff date",
+      "Must possess valid photo ID (Aadhaar, Voter ID, or Ration Card)",
+      "Structure must be listed in the slum survey",
+      "No prior allotment of government housing"
+    ],
+    "documents_required": [
+      "Aadhaar Card",
+      "Voter ID or Ration Card",
+      "Electricity bill or water bill as address proof",
+      "Photo ID of all family members",
+      "Slum survey inclusion proof (annexure)",
+      "Affidavit of non-ownership of other property"
+    ]
+  },
+  "common_issues": {
+    "builder_delay": {
+      "description": "Builder not completing SRA project on time",
+      "escalation": "File complaint with SRA CEO office",
+      "contact": "SRA Helpline: 022-22641818",
+      "legal_basis": "MRTP Act Section 33(10)"
+    },
+    "eligibility_dispute": {
+      "description": "Name missing from eligible list despite meeting criteria",
+      "escalation": "Apply to Competent Authority with supporting documents",
+      "contact": "SRA Ward Office",
+      "legal_basis": "DCR 33(10) Appendix IV"
+    },
+    "transit_camp": {
+      "description": "Not provided transit accommodation during construction",
+      "escalation": "File complaint with MHADA or SRA",
+      "contact": "MHADA Helpline: 022-22642527",
+      "legal_basis": "SRA Regulation Chapter 6"
+    },
+    "flat_quality": {
+      "description": "Defects in allotted SRA flat",
+      "escalation": "Written complaint to builder + copy to SRA",
+      "contact": "MahaRERA: 022-26590000",
+      "legal_basis": "RERA Act 2016 Section 14"
+    }
+  },
+  "legal_notice_template": {
+    "subject": "Legal Notice under SRA Rehabilitation Scheme",
+    "body_template": "To, The Developer/Builder, {builder_name}. This is to bring to your notice that the undersigned, {complainant_name}, resident of {address}, holding SRA eligibility under Survey No. {survey_no}, has been denied {issue_description}. This is in violation of {legal_basis}. You are hereby called upon to rectify the same within 15 days of receipt of this notice, failing which legal proceedings shall be initiated. Date: {date}. Complainant: {complainant_name}."
+  },
+  "ward_offices": {
+    "A": "Fort, Colaba",
+    "B": "Dongri, Sandhurst Road",
+    "C": "Bhuleshwar, Kalbadevi",
+    "D": "Malabar Hill, Grant Road",
+    "E": "Byculla, Reay Road",
+    "F_North": "Matunga, Sion",
+    "F_South": "Parel, Sewri",
+    "G_North": "Dharavi, Dadar",
+    "G_South": "Worli, Prabhadevi",
+    "H_East": "Bandra East, Khar",
+    "H_West": "Bandra West, Khar West",
+    "K_East": "Andheri East, Vile Parle",
+    "K_West": "Andheri West, Jogeshwari",
+    "L": "Kurla, Ghatkopar",
+    "M_East": "Govandi, Mankhurd, Chembur",
+    "M_West": "Chembur West",
+    "N": "Ghatkopar",
+    "P_North": "Malad, Kandivali",
+    "P_South": "Goregaon",
+    "R_Central": "Borivali",
+    "R_North": "Dahisar",
+    "R_South": "Kandivali",
+    "S": "Bhandup, Mulund",
+    "T": "Mulund, Nahur"
+  }
+}

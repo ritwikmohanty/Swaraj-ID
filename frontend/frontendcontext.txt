@@ -1,0 +1,135 @@
+First the idea overview:
+**Swaraj-ID Project Documentation**
+
+**1. The Core Idea and Problem Statement**  
+Swaraj-ID is a fully voice-first, WhatsApp + IVR AI platform that gives India’s 450 million informal migrant labour workers (blue-collar daily wagers, construction workers, factory hands, gig workers) a self-sovereign identity and a living, verifiable “Swaraj Score”.  
+
+The core problem is the daily reality of India’s 90% informal workforce (650 million people): workers arrive at Mumbai chowks or construction sites every morning and their entire professional history, skills, reliability, contracts, wages, safety records, and rights reset to zero. They cannot prove past performance, cannot demand fair wages under the new Labour Codes (implemented November 2025), cannot report violations without fear, and remain trapped in exploitation despite e-Shram registrations. This manifests as stagnant wages of ₹400–600 per day, hours of unpaid waiting at chowks, life-threatening heat and accidents, wage theft, no contracts, weak enforcement, and zero collective power.
+
+**2. The Problems Which We Are Solving**  
+Swaraj-ID directly solves every major daily challenge faced by informal labour workers:  
+
+- Low Wages & Economic Exploitation (stagnant real wages ₹400–600 in Mumbai construction/daily wage, wage theft, delayed payments, no overtime, middlemen cuts, suppressed wages due to surplus labour, exploitation at daily wage labour chowks, age discrimination by contractors)  
+- Job Insecurity & Precarious Employment (daily wage, contractual or gig work with no job security, high informality with 90% lacking contracts or benefits, new Labour Codes issues including raised layoff threshold to 300 workers, normalised fixed-term employment, harder strikes with 14-day notice and restrictions, gig economy algorithm-driven targets, arbitrary deactivation and no security)  
+- Hazardous Working Conditions & Safety Risks (construction falls, collapses, electrocution, dust and machinery accidents — ~38 fatal daily nationally, extreme Mumbai heat/humidity causing heatstroke and dehydration, lack of shade/proper water/medical aid/PPE/training, unsafe behaviours from long hours, pollution crackdowns stopping work and cutting daily earnings)  
+- Poor Health, Living Conditions & Social Security (occupational health problems including respiratory issues, back/shoulder pain, skin diseases, substance abuse, mental stress, migrant workers living in cramped on-site shanties or slums with no ventilation, poor sanitation, shared rooms and mosquito breeding grounds leading to malaria/dengue, almost no pensions/paid leave/unemployment benefits/maternity benefits for most, low registration with welfare boards such as Building & Other Construction Workers Act due to paperwork and awareness gaps)  
+- Discrimination, Exploitation & Other Issues (migrant exploitation by contractors, language/caste bias, skill paradox of surplus unskilled labour co-existing with ~2 million skilled construction worker shortage in 2025-26, weak unions and collective bargaining under new Labour Codes that require 51% membership for sole negotiating union, vulnerability to crises such as heat waves, pollution crackdowns and COVID-style lockdowns)
+
+**3. Our Solution**  
+Swaraj-ID is built as five specialised voice agents inside a single WhatsApp number or toll-free IVR. Every worker speaks naturally in Hindi, Bhojpuri, Marathi or any regional accent. Bhashini instantly routes the query to the correct agent. No menus, no typing, no separate apps — just one number, multiple expert voices. All agents share the same persistent Swaraj Score (cryptographic zk-SNARK proof on Polygon Edge blockchain) and memory. One voice note can trigger multiple agents in sequence if needed (e.g., wage issue automatically updates score and files grievance). The entire system works on feature phones via IVR and on basic Android via WhatsApp, with full offline queuing for data deserts.
+
+The five voice agents and the exact problems they solve (with grouped similar tasks):
+
+**Agent 1: Job Finder (covers Job Insecurity & Precarious Employment + parts of chowk exploitation & migration)**  
+Voice trigger: “Aaj kaam chahiye”, “Job batao” or “Kahan jaaun”  
+Handles: Real-time chowk matching based on collective Swaraj Scores, predictive migration advice using anonymised data, verified site/gig openings with guaranteed wage ranges from previous workers, age-bias-aware matching, protection against arbitrary gig deactivation.
+
+**Agent 2: Wage Protector (covers Low Wages & Economic Exploitation)**  
+Voice trigger: “Aaj kitna mila”, “Paisa nahi mila” or “Overtime batao”  
+Handles: End-of-day wage verification against new Labour Codes minimums, auto-reminder to contractor via WhatsApp, digital payslip generation, collective escalation for delays/theft/middlemen cuts, proof of past earnings for surplus-labour wage negotiations.
+
+**Agent 3: Safety & Health Guardian (covers Hazardous Working Conditions & Safety Risks + Poor Health, Living Conditions)**  
+Voice trigger: “Garmi lag rahi hai”, “Safety check”, “Accident hua” or “Ghar ki shikayat”  
+Handles: Daily heat/humidity/PPE/pollution alerts, symptom logging with nearest free clinic links, incident recording with auto BOCW compensation claim, housing/sanitation grievances for shanties, proactive safety scoring that updates Swaraj Score, medical aid and disease prevention guidance.
+
+**Agent 4: Rights & Grievance Advocate (covers Social Security + Discrimination, Exploitation & Other Issues + New Labour Codes & collective bargaining)**  
+Voice trigger: “Labour Code batao”, “Grievance file karo” or “Bima / scheme chahiye”  
+Handles: 60-second voice lessons on new Labour Codes (layoffs, fixed-term, strikes, contracts), voice-based digital contract creation, auto-scheme applications to e-Shram/Ayushman/BOCW, anonymous collective RTI/PG Portal filing (10+ similar reports trigger action), protection against contractor/language/caste bias and crisis response (heat waves, lockdowns, pollution crackdowns), weak-union support via collective bargaining.
+
+**Agent 5: Skill Builder & Score Master (covers Skill Paradox & Professional Reset across all categories)**  
+Voice trigger: “Mera score batao”, “Skill sikhao” or “Proof bhejo”  
+Handles: Supervisor voice batch rating → cryptographic Swaraj Score generation, daily 2-minute voice micro-lessons with quiz (addressing skilled-worker shortage amid unskilled surplus), skill micro-certificates added to score, zero-knowledge proof sharing to new contractors/sites, social recovery of full identity and history.  
+
+This multi-agent architecture turns a simple phone call or message into a complete personal labour rights ecosystem that solves every listed problem.
+
+
+
+
+FRONTEND IMPORTANT:
+
+# Frontend Features for Hackathon-Winning Swaraj-ID
+
+---
+
+## What the Frontend Actually Is
+
+You have one confirmed frontend: the PWA Score Dashboard (USP Step 10) — the page workers access via token link. But for a hackathon, judges never see a WhatsApp bot in full depth. **The frontend is where you win visually.** You need two separate frontends serving two different users.
+
+**Frontend 1: Worker PWA** — what the worker opens from their WhatsApp link on a basic Android.
+**Frontend 2: Judge/Stakeholder Demo Dashboard** — a real-time command centre that makes judges gasp. This is the one that wins.
+
+---
+
+## Frontend 1: Worker PWA
+
+This must work on a ₹3,000 Android with 2G. Every design decision serves that constraint.
+
+**Swaraj Score Display** — the score is the hero element. Large circular progress ring (0–100), colour-coded: red below 40, amber 40–70, green above 70. Animate it counting up when the page loads. Below it: "Aapka kaam proof hai" in bold Hindi. This single screen should make a construction worker feel proud, not confused.
+
+**Skill Badge Wall** — every unique skill tag the worker has earned becomes a visual badge. Concrete Pouring, Electrical Wiring, Scaffolding, Welding — each as a small icon with the score. Badges turn gold above 85/100. This is gamification that means something — each badge is a wage negotiation tool.
+
+**Timeline of Ratings** — a vertical scrollable timeline showing every VC ever minted. Date on left, supervisor initial + site hash on right, score as a coloured dot. Worker can see their entire professional history, possibly for the first time in their life. This moment — showing a daily wage worker that their work history exists and is theirs — is emotionally powerful. Build it to feel that way.
+
+**One-Tap Proof Share** — single large button at the bottom: "Proof Share Karo." Generates the 8-character code and pre-fills a WhatsApp share message. One tap opens WhatsApp with the message ready. Zero friction.
+
+**Safety Score Ring** — separate smaller ring below the main score showing their safety subscore from Agent 3. Colour coded. Tooltip in Hindi: "Yeh aapki site safety ka record hai."
+
+**Active Alerts Banner** — if the worker's site is at ORANGE or RED heat alert today, show a banner at the very top of the PWA in red. "Aaj bahut tez garmi hai. Paani piyo." This makes the PWA a daily-use tool, not just a proof tool.
+
+**Language Toggle** — Hindi / Marathi / English toggle in the top right. Three lines of code with i18n. Shows you built for real users.
+
+---
+
+## Frontend 2: The Judge Dashboard (This Wins the Hackathon)
+
+This is a real-time, visually stunning operations dashboard. Not what workers use — what NGOs, labour inspectors, researchers, and hackathon judges see. Build it in React with Recharts or D3. Deploy it publicly. Open it on a laptop during your pitch.
+
+### Live Map of Mumbai Construction Sites
+
+Use Mapbox GL JS or Leaflet. Show Mumbai as a dark map. Every registered construction site is a pulsing dot. Dot colour = current safety alert level: green (safe), yellow, orange, red. Hovering a dot shows: site name, number of active workers, current temperature, today's incident count.
+
+During your demo, this map is live. When you trigger a demo heat alert, a dot changes colour in real time. Judges will lean forward.
+
+### Swaraj Score Distribution
+
+A live histogram showing score distribution across all workers. X-axis: score ranges (0–20, 20–40, etc.). Y-axis: number of workers. This visualises the entire ecosystem's health at a glance. Add a "Before Swaraj-ID" ghost distribution (flat, low scores) vs current distribution (right-skewed, improving) to show impact narrative.
+
+### Real-Time Activity Feed
+
+Right side panel — a live feed of anonymised events firing through the system. "Worker in Dharavi reported heat symptoms — clinic suggested." "Toli of 6 rated 91/100 in Kurla site." "Wage violation flagged — auto reminder sent to contractor." "SOS resolved — Sion hospital." This should update every few seconds during the demo. Pre-load it with realistic fake events for the pitch, with one or two real live events if your bot has test users.
+
+### Collective Grievance Heatmap
+
+A separate tab showing a heatmap overlay on the Mumbai map — density of grievances filed by area. Darker = more grievances. This immediately communicates to any judge or policymaker: here are the problem zones, here is the data that has never existed before.
+
+### Impact Counters (Animated)
+
+Four large numbers at the top of the dashboard, counting up when the page loads:
+
+"Workers Protected Today: 1,247" — "Wages Secured This Month: ₹18.4 Lakh" — "Incidents Recorded: 43" — "Grievances Filed: 127"
+
+For the hackathon these are seeded demo numbers. But the infrastructure to make them real exists.
+
+### Safety Score Leaderboard (Sites, Not Workers)
+
+A ranked table of construction sites by their aggregate safety score. Site name, average worker safety score, incident rate, PPE compliance rate. Sites scoring above 85 get a "Safe Site" badge. This is the contractor incentive mechanism made visual — contractors can see this and compete. Judges immediately understand the systemic impact.
+
+### Labour Code Violation Tracker
+
+A timeline chart (line graph, last 30 days) showing violations detected vs violations resolved. Two lines — detected in red, resolved in green. The gap between them is the enforcement failure that Swaraj-ID is closing. This single chart tells the entire problem-solution story visually.
+
+### Live Bot Simulator Panel
+
+A WhatsApp-style chat interface embedded in the dashboard. Judges can type (or you type during the demo): "Aaj ₹480 mila" and see the bot respond in real time, exactly as a worker would see it. This eliminates the "can we see a demo" problem — the demo is always live, always on screen, judges can try it themselves.
+
+This panel is the single most important UI element for the pitch. Build it first within the judge dashboard.
+
+---
+
+## What to Build in What Order
+
+Build the Worker PWA first — it's simpler and serves the core USP. Score display, skill badges, timeline, proof share button. Get this working with real data from your Firestore.
+
+Then build the Judge Dashboard. Start with the bot simulator panel (most impactful for demo). Then the live map. Then impact counters. Then activity feed. Add the charts last.
+
+The combination of a worker opening a beautiful PWA on their phone showing their life's work history — and a judge simultaneously watching it appear on the dashboard map in real time — is your winning moment. Build toward that single demo scene.

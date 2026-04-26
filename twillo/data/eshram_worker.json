@@ -1,0 +1,82 @@
+{
+  "scheme_name": "e-Shram (Unorganized Workers Registration)",
+  "description": "National database for unorganized workers — provides UAN and access to government welfare schemes",
+  "eligibility": {
+    "criteria": [
+      "Age between 16-59 years",
+      "Unorganized sector worker (not a member of EPFO/ESIC)",
+      "Must have Aadhaar card",
+      "Must have active mobile number linked to Aadhaar",
+      "Income less than Rs 2 lakh per annum"
+    ],
+    "eligible_workers": [
+      "Construction workers (mazdoor)",
+      "Street vendors (feriwala)",
+      "Domestic workers (ghar ka kaam)",
+      "Rickshaw/auto drivers",
+      "Agricultural labourers (khet mazdoor)",
+      "MGNREGA workers",
+      "Fishermen (machhiwala)",
+      "Beedi/tendu workers",
+      "Salt workers",
+      "Plantation workers",
+      "Gig workers (delivery, ride-hailing)"
+    ]
+  },
+  "registration_flow": {
+    "step_1": {
+      "action": "Provide Aadhaar number",
+      "detail": "System verifies Aadhaar with UIDAI"
+    },
+    "step_2": {
+      "action": "Provide personal details",
+      "detail": "Name, date of birth, gender, address, mobile number"
+    },
+    "step_3": {
+      "action": "Select occupation type",
+      "detail": "Choose from list of unorganized worker categories"
+    },
+    "step_4": {
+      "action": "Provide bank account details",
+      "detail": "Account number, IFSC code, bank name"
+    },
+    "step_5": {
+      "action": "Confirm and submit",
+      "detail": "OTP verification on Aadhaar-linked mobile"
+    },
+    "step_6": {
+      "action": "Receive e-Shram card (UAN)",
+      "detail": "12-digit Universal Account Number issued via SMS"
+    }
+  },
+  "benefits": [
+    "Accidental insurance of Rs 2 lakh (death) and Rs 1 lakh (partial disability)",
+    "Access to PM Shram Yogi Mandhan pension scheme",
+    "Access to PM Jeevan Jyoti Bima Yojana",
+    "Access to PM Suraksha Bima Yojana",
+    "Priority for ration and housing schemes",
+    "Free Ayushman Bharat health coverage (PMJAY)"
+  ],
+  "required_documents": [
+    "Aadhaar Card (mandatory)",
+    "Mobile number linked to Aadhaar",
+    "Bank passbook or cancelled cheque"
+  ],
+  "occupation_categories": {
+    "construction": "Building and Construction Worker",
+    "street_vendor": "Street Vendor / Hawker",
+    "domestic": "Domestic Worker / Household Help",
+    "transport": "Auto/Rickshaw/Taxi Driver",
+    "agriculture": "Agricultural Labourer",
+    "fishing": "Fisherman / Fish Worker",
+    "manufacturing": "Beedi / Tendu / Salt Worker",
+    "gig": "Gig / Platform Worker",
+    "other": "Other Unorganized Worker"
+  },
+  "helpline": {
+    "number": "14434",
+    "toll_free": "1800-11-4434",
+    "portal": "https://eshram.gov.in",
+    "csc_center": "Nearest Common Service Centre (CSC)"
+  }
+}

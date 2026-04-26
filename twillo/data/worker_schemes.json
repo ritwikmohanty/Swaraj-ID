@@ -1,0 +1,542 @@
+{
+    "bocw": {
+        "scheme": "BOCW Maharashtra",
+        "board": "Maharashtra Building & Other Construction Workers Welfare Board",
+        "registration_fee": "Rs 25 + Rs 1 contribution",
+        "renewal": "Every 3 years",
+        "eligibility": {
+            "age_min": 18,
+            "age_max": 60,
+            "work_days_required": 90,
+            "work_days_period": "past 12 months",
+            "proof_options": [
+                "Employer certificate",
+                "90-day self-declaration",
+                "Work log from this system"
+            ]
+        },
+        "benefits": {
+            "education": {
+                "class_1_to_7": {
+                    "amount": 2000,
+                    "per": "year/child"
+                },
+                "class_8_to_10": {
+                    "amount": 5000,
+                    "per": "year/child"
+                },
+                "class_11_to_12": {
+                    "amount": 8000,
+                    "per": "year/child"
+                },
+                "graduation": {
+                    "amount": 15000,
+                    "per": "year/child"
+                },
+                "professional": {
+                    "amount": 25000,
+                    "per": "year/child"
+                },
+                "max_children": 2
+            },
+            "maternity": {
+                "female_worker": {
+                    "amount": 15000,
+                    "limit": "first 2 deliveries"
+                },
+                "male_worker_wife": {
+                    "amount": 10000,
+                    "limit": "first 2 deliveries"
+                }
+            },
+            "medical": {
+                "hospitalization": {
+                    "amount": 100000,
+                    "per": "year"
+                },
+                "glasses": {
+                    "amount": 2000,
+                    "per": "once in 3 years"
+                },
+                "dentures": {
+                    "amount": 3000,
+                    "per": "once"
+                }
+            },
+            "housing": {
+                "new_house": {
+                    "amount": 200000,
+                    "per": "one-time grant"
+                },
+                "repair": {
+                    "amount": 50000,
+                    "per": "one-time grant"
+                }
+            },
+            "pension": {
+                "monthly_amount": 3000,
+                "start_age": 60,
+                "contribution_period_years": 5
+            },
+            "death_benefit": {
+                "natural": 200000,
+                "accident": 500000
+            },
+            "funeral": 10000,
+            "disability": {
+                "permanent_full": 200000,
+                "permanent_partial": 100000,
+                "temporary": "50% of daily wage during treatment"
+            },
+            "marriage_assistance": {
+                "amount": 30000,
+                "limit": "2 children"
+            },
+            "tool_kit": {
+                "amount": 5000,
+                "per": "one-time"
+            }
+        },
+        "helpline": "1800-233-3355",
+        "portal": "https://mahabocw.in",
+        "registration_at": "District Labour Office or online via mahabocw.in"
+    },
+    "entitlement_matrix": [
+        {
+            "scheme_id": "eshram",
+            "name": "e-Shram UAN Card",
+            "name_hi": "e-Shram Card",
+            "check_fields": [
+                "age",
+                "workType"
+            ],
+            "criteria": {
+                "age_min": 16,
+                "age_max": 59,
+                "work_types": [
+                    "construction",
+                    "street_vendor",
+                    "domestic",
+                    "transport",
+                    "agriculture",
+                    "fishing",
+                    "manufacturing",
+                    "gig",
+                    "other"
+                ],
+                "income_max": 200000
+            },
+            "benefit": "Rs 2 lakh accident insurance, Rs 1 lakh partial disability",
+            "benefit_hi": "2 lakh ka accident insurance, 1 lakh partial disability",
+            "helpline": "14434",
+            "portal": "https://eshram.gov.in"
+        },
+        {
+            "scheme_id": "pmjay",
+            "name": "PM Jan Arogya Yojana (Ayushman Bharat)",
+            "name_hi": "Ayushman Bharat",
+            "check_fields": [
+                "workType",
+                "city"
+            ],
+            "criteria": {
+                "secc_listed": true,
+                "work_types": [
+                    "construction",
+                    "domestic",
+                    "street_vendor",
+                    "transport",
+                    "agriculture",
+                    "fishing",
+                    "manufacturing",
+                    "gig",
+                    "other"
+                ]
+            },
+            "benefit": "Rs 5 lakh per family per year for hospitalization",
+            "benefit_hi": "5 lakh saalana hospitalization cover",
+            "helpline": "14555",
+            "portal": "https://pmjay.gov.in"
+        },
+        {
+            "scheme_id": "mjpjay",
+            "name": "Mahatma Phule Jan Arogya Yojana",
+            "name_hi": "Mahatma Phule Yojana",
+            "check_fields": [
+                "city"
+            ],
+            "criteria": {
+                "state": "Maharashtra",
+                "ration_card": [
+                    "yellow",
+                    "orange"
+                ],
+                "income_max": 100000
+            },
+            "benefit": "Rs 1.5 lakh per year (Rs 2.5 lakh for kidney transplant)",
+            "benefit_hi": "1.5 lakh saalana medical cover",
+            "helpline": "155388",
+            "portal": "https://jeevandayee.gov.in"
+        },
+        {
+            "scheme_id": "pm_shram_yogi",
+            "name": "PM Shram Yogi Mandhan Pension",
+            "name_hi": "PM Shram Yogi Pension",
+            "check_fields": [
+                "age"
+            ],
+            "criteria": {
+                "age_min": 18,
+                "age_max": 40,
+                "income_max_monthly": 15000,
+                "not_member_of": [
+                    "EPFO",
+                    "ESIC",
+                    "NPS"
+                ]
+            },
+            "benefit": "Rs 3,000 per month pension after age 60",
+            "benefit_hi": "60 saal baad 3 hajar mahina pension",
+            "contribution": {
+                "age_18": 55,
+                "age_25": 80,
+                "age_30": 105,
+                "age_35": 150,
+                "age_40": 200
+            },
+            "helpline": "1800-267-6888",
+            "portal": "https://maandhan.in"
+        },
+        {
+            "scheme_id": "ignoaps",
+            "name": "Indira Gandhi National Old Age Pension",
+            "name_hi": "Vridhavastha Pension",
+            "check_fields": [
+                "age"
+            ],
+            "criteria": {
+                "age_min": 65,
+                "bpl": true,
+                "state": "Maharashtra"
+            },
+            "benefit": "Rs 600 per month (Rs 200 Central + Rs 400 State)",
+            "benefit_hi": "600 rupaye mahina pension",
+            "helpline": "District Social Welfare Office"
+        },
+        {
+            "scheme_id": "sanjay_gandhi",
+            "name": "Sanjay Gandhi Niradhar Anudan Yojana",
+            "name_hi": "Sanjay Gandhi Niradhar Pension",
+            "check_fields": [
+                "age"
+            ],
+            "criteria": {
+                "categories": [
+                    "widow",
+                    "destitute",
+                    "disabled_40_percent",
+                    "orphan_under_25"
+                ],
+                "income_max": 21000,
+                "state": "Maharashtra"
+            },
+            "benefit": "Rs 1,000-1,500 per month",
+            "benefit_hi": "1000 se 1500 rupaye mahina",
+            "helpline": "District Social Welfare Office"
+        },
+        {
+            "scheme_id": "pm_suraksha_bima",
+            "name": "PM Suraksha Bima Yojana",
+            "name_hi": "PM Suraksha Bima",
+            "check_fields": [
+                "age"
+            ],
+            "criteria": {
+                "age_min": 18,
+                "age_max": 70,
+                "bank_account": true
+            },
+            "benefit": "Rs 2 lakh accident cover for Rs 20/year premium",
+            "benefit_hi": "20 rupaye saal mein 2 lakh ka accident cover",
+            "helpline": "1800-180-1111"
+        },
+        {
+            "scheme_id": "pm_jeevan_jyoti",
+            "name": "PM Jeevan Jyoti Bima Yojana",
+            "name_hi": "PM Jeevan Jyoti Bima",
+            "check_fields": [
+                "age"
+            ],
+            "criteria": {
+                "age_min": 18,
+                "age_max": 55,
+                "bank_account": true
+            },
+            "benefit": "Rs 2 lakh life cover for Rs 436/year premium",
+            "benefit_hi": "436 rupaye saal mein 2 lakh ka life insurance",
+            "helpline": "1800-180-1111"
+        }
+    ],
+    "child_family_benefits": [
+        {
+            "id": "education_scholarship",
+            "name": "BOCW Education Scholarship",
+            "name_hi": "Bacchon ki padhai ke liye scholarship",
+            "condition": "Worker registered with BOCW, child in class 1-12 or college",
+            "amounts": {
+                "class_1_to_7": 2000,
+                "class_8_to_10": 5000,
+                "class_11_to_12": 8000,
+                "graduation": 15000,
+                "professional_degree": 25000
+            },
+            "max_children": 2,
+            "required_proof": [
+                "Child's school ID",
+                "Worker's BOCW registration",
+                "Previous year marksheet"
+            ]
+        },
+        {
+            "id": "maternity_benefit",
+            "name": "Maternity Benefit",
+            "name_hi": "Maternity Benefit",
+            "condition": "Female worker registered with BOCW",
+            "amount_female": 15000,
+            "amount_male_spouse": 10000,
+            "limit": "First 2 deliveries",
+            "required_proof": [
+                "Hospital discharge certificate",
+                "Birth certificate",
+                "BOCW registration"
+            ]
+        },
+        {
+            "id": "housing_assistance",
+            "name": "Housing Assistance Grant",
+            "name_hi": "Ghar banane ke liye grant",
+            "condition": "Registered BOCW worker, no existing house",
+            "amount_new": 200000,
+            "amount_repair": 50000,
+            "required_proof": [
+                "No-house certificate from Tehsildar",
+                "BOCW registration",
+                "Aadhaar"
+            ]
+        },
+        {
+            "id": "tool_kit",
+            "name": "Tool Kit Allowance",
+            "name_hi": "Tool kit ke liye paisa",
+            "condition": "Registered BOCW worker in specific trades",
+            "amount": 5000,
+            "frequency": "One-time",
+            "eligible_trades": [
+                "mason",
+                "carpenter",
+                "plumber",
+                "electrician",
+                "painter",
+                "welder"
+            ]
+        },
+        {
+            "id": "funeral_assistance",
+            "name": "Funeral Assistance",
+            "name_hi": "Antim sanskar ke liye madad",
+            "condition": "Death of registered worker",
+            "amount": 10000,
+            "required_proof": [
+                "Death certificate",
+                "BOCW registration",
+                "Nominee's Aadhaar"
+            ]
+        },
+        {
+            "id": "disability_pension",
+            "name": "Disability Pension",
+            "name_hi": "Viklangta Pension",
+            "condition": "40%+ disability",
+            "amount_range": "Rs 1,000-3,000 per month",
+            "required_proof": [
+                "Disability certificate from Civil Surgeon",
+                "BOCW registration"
+            ]
+        },
+        {
+            "id": "marriage_assistance",
+            "name": "Marriage Assistance",
+            "name_hi": "Shaadi ke liye madad",
+            "condition": "Registered BOCW worker's children",
+            "amount": 30000,
+            "limit": "2 children",
+            "required_proof": [
+                "Marriage certificate",
+                "BOCW registration",
+                "Invitation card"
+            ]
+        }
+    ],
+    "maharashtra_cities": {
+        "mumbai": {
+            "code": "MUM",
+            "district": "Mumbai"
+        },
+        "thane": {
+            "code": "THN",
+            "district": "Thane"
+        },
+        "pune": {
+            "code": "PUN",
+            "district": "Pune"
+        },
+        "nashik": {
+            "code": "NSK",
+            "district": "Nashik"
+        },
+        "nagpur": {
+            "code": "NGP",
+            "district": "Nagpur"
+        },
+        "aurangabad": {
+            "code": "AUR",
+            "district": "Aurangabad"
+        },
+        "solapur": {
+            "code": "SLP",
+            "district": "Solapur"
+        },
+        "kolhapur": {
+            "code": "KLP",
+            "district": "Kolhapur"
+        },
+        "navi mumbai": {
+            "code": "NVM",
+            "district": "Thane"
+        },
+        "kalyan": {
+            "code": "KLY",
+            "district": "Thane"
+        },
+        "dombivli": {
+            "code": "DMB",
+            "district": "Thane"
+        },
+        "vasai": {
+            "code": "VSI",
+            "district": "Palghar"
+        },
+        "bhiwandi": {
+            "code": "BHW",
+            "district": "Thane"
+        },
+        "panvel": {
+            "code": "PNV",
+            "district": "Raigad"
+        },
+        "sangli": {
+            "code": "SNG",
+            "district": "Sangli"
+        },
+        "jalgaon": {
+            "code": "JLG",
+            "district": "Jalgaon"
+        },
+        "akola": {
+            "code": "AKL",
+            "district": "Akola"
+        },
+        "latur": {
+            "code": "LTR",
+            "district": "Latur"
+        },
+        "dhule": {
+            "code": "DHL",
+            "district": "Dhule"
+        },
+        "ahmednagar": {
+            "code": "ANG",
+            "district": "Ahmednagar"
+        },
+        "palghar": {
+            "code": "PLG",
+            "district": "Palghar"
+        },
+        "raigad": {
+            "code": "RGD",
+            "district": "Raigad"
+        },
+        "ratnagiri": {
+            "code": "RTG",
+            "district": "Ratnagiri"
+        },
+        "sindhudurg": {
+            "code": "SND",
+            "district": "Sindhudurg"
+        },
+        "satara": {
+            "code": "STR",
+            "district": "Satara"
+        },
+        "amravati": {
+            "code": "AMR",
+            "district": "Amravati"
+        },
+        "chandrapur": {
+            "code": "CHP",
+            "district": "Chandrapur"
+        },
+        "wardha": {
+            "code": "WRD",
+            "district": "Wardha"
+        },
+        "yavatmal": {
+            "code": "YTM",
+            "district": "Yavatmal"
+        },
+        "beed": {
+            "code": "BED",
+            "district": "Beed"
+        },
+        "osmanabad": {
+            "code": "OSM",
+            "district": "Osmanabad"
+        },
+        "nanded": {
+            "code": "NND",
+            "district": "Nanded"
+        },
+        "parbhani": {
+            "code": "PRB",
+            "district": "Parbhani"
+        },
+        "hingoli": {
+            "code": "HNG",
+            "district": "Hingoli"
+        },
+        "jalna": {
+            "code": "JLN",
+            "district": "Jalna"
+        },
+        "buldhana": {
+            "code": "BLD",
+            "district": "Buldhana"
+        },
+        "washim": {
+            "code": "WSH",
+            "district": "Washim"
+        },
+        "gondia": {
+            "code": "GND",
+            "district": "Gondia"
+        },
+        "bhandara": {
+            "code": "BHN",
+            "district": "Bhandara"
+        },
+        "gadchiroli": {
+            "code": "GDC",
+            "district": "Gadchiroli"
+        }
+    }
+}

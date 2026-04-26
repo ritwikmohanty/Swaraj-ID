@@ -1,0 +1,112 @@
+{
+  "scheme_name": "BMC Municipal Grievance System",
+  "description": "Civic complaint registration and tracking for Mumbai Municipal Corporation (BMC)",
+  "complaint_categories": {
+    "pothole": {
+      "name_hi": "Sadak mein gaddha",
+      "name_en": "Pothole / Road damage",
+      "department": "Roads Department",
+      "sla_hours": 48,
+      "escalation": "Ward Engineer → Assistant Commissioner → Deputy Commissioner"
+    },
+    "garbage": {
+      "name_hi": "Kachra / Safai",
+      "name_en": "Garbage / Solid Waste",
+      "department": "Solid Waste Management (SWM)",
+      "sla_hours": 24,
+      "escalation": "Ward Supervisor → Assistant Commissioner → DMC (Zone)"
+    },
+    "water_supply": {
+      "name_hi": "Pani ki samasya",
+      "name_en": "Water Supply Issue",
+      "department": "Hydraulic Engineering",
+      "sla_hours": 24,
+      "escalation": "Ward Plumber → Executive Engineer → Hydraulic Engineer"
+    },
+    "drainage": {
+      "name_hi": "Nala / Gutter band",
+      "name_en": "Drainage / Sewage blockage",
+      "department": "Sewerage Operations",
+      "sla_hours": 12,
+      "escalation": "Ward Gang → Executive Engineer → Chief Engineer (SWD)"
+    },
+    "streetlight": {
+      "name_hi": "Sadak ki batti kharab",
+      "name_en": "Street Light not working",
+      "department": "Electrical Department",
+      "sla_hours": 48,
+      "escalation": "Ward Electrician → Executive Engineer → Chief Engineer"
+    },
+    "encroachment": {
+      "name_hi": "Kabza / Encroachment",
+      "name_en": "Illegal Encroachment",
+      "department": "Removal of Encroachment",
+      "sla_hours": 72,
+      "escalation": "Ward Inspector → Assistant Commissioner → DMC"
+    },
+    "building_danger": {
+      "name_hi": "Khatarnak imarat",
+      "name_en": "Dangerous Building",
+      "department": "Building Proposal & Removal",
+      "sla_hours": 6,
+      "escalation": "Ward Building Inspector → Executive Engineer → Municipal Commissioner (Emergency)"
+    },
+    "mosquito": {
+      "name_hi": "Machhar / Dengue",
+      "name_en": "Mosquito / Vector Control",
+      "department": "Insecticide Department",
+      "sla_hours": 48,
+      "escalation": "Ward Health Inspector → Medical Officer → Executive Health Officer"
+    },
+    "noise": {
+      "name_hi": "Shor / Noise",
+      "name_en": "Noise Pollution",
+      "department": "Environment Department",
+      "sla_hours": 24,
+      "escalation": "Ward Inspector → Police + BMC Environment Cell"
+    },
+    "other": {
+      "name_hi": "Koi aur shikayat",
+      "name_en": "Other Complaint",
+      "department": "General Administration",
+      "sla_hours": 72,
+      "escalation": "Ward Officer → Assistant Commissioner → DMC"
+    }
+  },
+  "ward_info": {
+    "A": {"name": "Fort / Colaba", "helpline": "022-22620251"},
+    "B": {"name": "Dongri / Sandhurst Road", "helpline": "022-23774057"},
+    "C": {"name": "Bhuleshwar / Kalbadevi", "helpline": "022-22060814"},
+    "D": {"name": "Malabar Hill / Grant Road", "helpline": "022-23691874"},
+    "E": {"name": "Byculla / Reay Road", "helpline": "022-23090783"},
+    "F_North": {"name": "Matunga / Sion", "helpline": "022-24011863"},
+    "F_South": {"name": "Parel / Sewri", "helpline": "022-24137807"},
+    "G_North": {"name": "Dharavi / Dadar", "helpline": "022-24225925"},
+    "G_South": {"name": "Worli / Prabhadevi", "helpline": "022-24305081"},
+    "H_East": {"name": "Bandra East / Khar East", "helpline": "022-26410058"},
+    "H_West": {"name": "Bandra West / Khar West", "helpline": "022-26424201"},
+    "K_East": {"name": "Andheri East / Vile Parle East", "helpline": "022-26827492"},
+    "K_West": {"name": "Andheri West / Jogeshwari West", "helpline": "022-26320032"},
+    "L": {"name": "Kurla", "helpline": "022-26500227"},
+    "M_East": {"name": "Govandi / Mankhurd", "helpline": "022-25560081"},
+    "M_West": {"name": "Chembur", "helpline": "022-25226091"},
+    "N": {"name": "Ghatkopar", "helpline": "022-25132926"},
+    "P_North": {"name": "Malad", "helpline": "022-28824891"},
+    "P_South": {"name": "Goregaon", "helpline": "022-28722334"},
+    "R_Central": {"name": "Borivali", "helpline": "022-28915588"},
+    "R_North": {"name": "Dahisar", "helpline": "022-28281006"},
+    "R_South": {"name": "Kandivali", "helpline": "022-28072498"},
+    "S": {"name": "Bhandup / Mulund", "helpline": "022-25632370"},
+    "T": {"name": "Mulund / Nahur", "helpline": "022-25631201"}
+  },
+  "grievance_template": {
+    "subject": "Municipal Grievance - {category}",
+    "body_template": "Complaint by {complainant_name}. Category: {category}. Location: {address}, Ward: {ward}. Description: {complaint_description}. Date: {date}. Contact: {phone_number}. Case ID: {case_id}. Expected resolution: {sla_hours} hours."
+  },
+  "helplines": {
+    "bmc_main": "1916",
+    "disaster": "108",
+    "fire": "101",
+    "portal": "https://portal.mcgm.gov.in"
+  }
+}

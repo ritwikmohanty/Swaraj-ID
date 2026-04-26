@@ -1,0 +1,108 @@
+# Dependencies
+node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+.project
+.classpath
+*.c9/
+*.iml
+*.iws
+*.iml
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+pnpm-debug.log*
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage reports
+coverage/
+.nyc_output/
+*.lcov
+
+# Build and dist directories
+dist/
+build/
+out/
+.next/
+.nuxt/
+.cache/
+.vuepress/dist/
+
+# Testing
+.mocha
+test-results/
+junit.xml
+
+# System files
+Thumbs.db
+.AppleDouble
+.LSOverride
+*.swp
+
+# Audio/Media files (if generated)
+*.wav
+*.mp3
+*.ogg
+*.webm
+
+# PDF files (if generated, but check if needed in repo)
+# public/pdfs/*.pdf  # Uncomment if PDFs are generated
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+.mongo/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.bak
+
+# OS-specific
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+
+# Node-specific
+npm-debug.log
+.npm
+.node_repl_history
+
+# Misc
+.cache/
+.eslintcache
+.stylelintcache

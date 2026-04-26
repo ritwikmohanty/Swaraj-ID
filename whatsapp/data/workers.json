@@ -1,0 +1,70 @@
+{
+  "workers": {
+    "WKR-20260228-00001": {
+      "workerId": "WKR-20260228-00001",
+      "phone": "+919999999999",
+      "name": "Raju Kumar",
+      "city": "Mumbai",
+      "workType": "construction",
+      "registeredAt": "2026-02-28T14:01:18.071Z",
+      "updatedAt": "2026-02-28T14:03:08.715Z",
+      "workLog": [
+        {
+          "date": "2026-02-28",
+          "hours": 8,
+          "rate": 1,
+          "earned": 8,
+          "paid": false,
+          "loggedAt": "2026-02-28T14:03:08.715Z"
+        }
+      ],
+      "disputes": []
+    },
+    "WKR-20260228-00002": {
+      "workerId": "WKR-20260228-00002",
+      "phone": "+917249011061",
+      "name": "Mohak",
+      "city": "Mumbai",
+      "workType": "plumber",
+      "registeredAt": "2026-02-28T14:47:25.011Z",
+      "updatedAt": "2026-02-28T16:46:39.884Z",
+      "workLog": [
+        {
+          "date": "2026-02-28",
+          "hours": 10,
+          "rate": 600,
+          "earned": 6000,
+          "paid": false,
+          "loggedAt": "2026-02-28T14:48:23.092Z"
+        }
+      ],
+      "disputes": []
+    },
+    "WKR-20260228-00003": {
+      "workerId": "WKR-20260228-00003",
+      "phone": " 919876543210",
+      "name": "Raju",
+      "city": "Mumbai",
+      "workType": "construction",
+      "walletAddress": "0x7148B63f7E89c5d991C24883d6349cec328C2440",
+      "registeredAt": "2026-02-28T16:42:07.366Z",
+      "updatedAt": "2026-02-28T16:42:31.583Z",
+      "workLog": [
+        {
+          "date": "2026-02-28",
+          "hours": 2,
+          "rate": 200,
+          "earned": 400,
+          "paid": false,
+          "loggedAt": "2026-02-28T16:42:31.583Z"
+        }
+      ],
+      "disputes": []
+    }
+  },
+  "disputes": {},
+  "counters": {
+    "workerSeq": 3,
+    "disputeSeq": 0
+  }
+}

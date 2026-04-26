@@ -1,0 +1,233 @@
+{
+  "labour_acts": {
+    "minimum_wages_act": {
+      "name": "Minimum Wages Act, 1948",
+      "hindiName": "Nyuntam Vetan Adhiniyam",
+      "description": "Ensures every worker gets minimum wage as per state notification",
+      "key_rights": [
+        "Har mazdoor ko kam se kam minimum wage milna chahiye",
+        "State government har saal minimum wage fix karti hai",
+        "Agar employer minimum wage nahi deta to FIR kar sakte hain",
+        "Overtime ke liye double wage milna chahiye"
+      ],
+      "current_rates": {
+        "maharashtra_unskilled": "₹536/day (Zone I), ₹486/day (Zone II), ₹446/day (Zone III)",
+        "central_minimum": "₹178/day (as per Central advisory)"
+      },
+      "complaint_helpline": "1800-11-0039",
+      "complaint_portal": "https://shramsuvidha.gov.in"
+    },
+    "payment_of_wages_act": {
+      "name": "Payment of Wages Act, 1936",
+      "hindiName": "Vetan Bhugtan Adhiniyam",
+      "description": "Ensures timely payment of wages without unauthorized deductions",
+      "key_rights": [
+        "Wages mahine ki 7 tarikh tak milne chahiye (1000 se kam workers wali jagah pe 10 tak)",
+        "Employer illegally wages nahi kaat sakta",
+        "Wage slip milni chahiye har mahine",
+        "Agar wages nahi milti to Labour Inspector ko complaint kar sakte hain"
+      ],
+      "complaint_helpline": "1800-11-0039"
+    },
+    "equal_remuneration_act": {
+      "name": "Equal Remuneration Act, 1976",
+      "hindiName": "Saman Parishramic Adhiniyam",
+      "description": "Equal pay for equal work regardless of gender",
+      "key_rights": [
+        "Aurat aur aadmi ko ek hi kaam ke liye barabar paisa milna chahiye",
+        "Recruitment mein gender discrimination nahi ho sakta",
+        "Violation pe employer ko 10,000 fine aur jail ho sakti hai"
+      ]
+    },
+    "workmen_compensation_act": {
+      "name": "Workmen's Compensation Act, 1923",
+      "hindiName": "Kaamgar Muavza Adhiniyam",
+      "description": "Compensation for workplace injuries and accidents",
+      "key_rights": [
+        "Kaam ke dauraan chot lagne pe employer ko muavza dena padega",
+        "Maut hone pe dependent ko minimum ₹1,20,000 milega",
+        "Permanent disability pe bhi full compensation milega",
+        "Employer ke paas insurance hona chahiye workers ke liye"
+      ],
+      "claim_process": "Labour Commissioner office mein Form C bharo"
+    },
+    "building_construction_workers_act": {
+      "name": "Building & Other Construction Workers Act, 1996",
+      "hindiName": "Bhavan Nirman Shramik Adhiniyam",
+      "description": "Welfare and safety of construction workers",
+      "key_rights": [
+        "Construction workers ko welfare board mein register hona chahiye",
+        "Registration ke baad pension, education grant, maternity benefit milta hai",
+        "Safety equipment employer ko dena padega — helmet, boots, harness",
+        "Construction site pe first-aid aur drinking water zaroori hai",
+        "Child labour (14 saal se kam) strictly banned hai"
+      ],
+      "registration_portal": "https://bocw.nic.in",
+      "maharashtra_welfare_board": "https://mahabocw.in"
+    },
+    "contract_labour_act": {
+      "name": "Contract Labour (Regulation & Abolition) Act, 1970",
+      "hindiName": "Thekedar Shramik Adhiniyam",
+      "description": "Protection of workers employed through contractors",
+      "key_rights": [
+        "Contractor ke through kaam karte ho to bhi principal employer zimmedar hai",
+        "Canteen, rest room, first-aid milna chahiye 20 se zyada workers hone pe",
+        "Wages contractor se nahi mile to principal employer se maang sakte ho",
+        "Contractor ka licence hona zaroori hai"
+      ]
+    },
+    "interstate_migrant_workers_act": {
+      "name": "Inter-State Migrant Workers Act, 1979",
+      "hindiName": "Antarrajya Pravasi Shramik Adhiniyam",
+      "description": "Protection of workers migrating between states",
+      "key_rights": [
+        "Doosre state mein kaam karte ho to displacement allowance milna chahiye",
+        "Journey allowance employer dega — aane aur jaane dono ka",
+        "Equal wages milni chahiye jo us state ke workers ko milti hai",
+        "Medical facilities free milni chahiye"
+      ]
+    },
+    "social_security_code_2020": {
+      "name": "Social Security Code, 2020",
+      "hindiName": "Samajik Suraksha Sanhita 2020",
+      "description": "New consolidated labour law for social security of all workers",
+      "key_rights": [
+        "Gig workers aur platform workers bhi ab covered hain",
+        "Unorganized workers ke liye National Social Security Board banega",
+        "Gratuity, PF, maternity benefit, disability cover sabke liye",
+        "e-Shram registration se sab schemes ka benefit milega"
+      ]
+    },
+    "child_labour_act": {
+      "name": "Child & Adolescent Labour Act, 1986 (Amended 2016)",
+      "hindiName": "Bal Shram Adhiniyam",
+      "description": "Prohibition of child labour and protection of adolescent workers",
+      "key_rights": [
+        "14 saal se chote bachche se koi bhi kaam karana kanoon ke khilaf hai",
+        "14-18 saal ke bachche sirf non-hazardous kaam kar sakte hain",
+        "Violation pe 6 mahine se 2 saal jail aur fine",
+        "Childline helpline: 1098"
+      ],
+      "helpline": "1098"
+    }
+  },
+  "grievance_categories": {
+    "wages_not_paid": {
+      "name": "Wages Not Paid / Delayed",
+      "hindiName": "Vetan Nahi Mila / Deri",
+      "description": "Worker ki wages nahi mili ya late mili",
+      "severity": "high",
+      "resolution_sla_days": 7,
+      "escalation_to": "Labour Inspector"
+    },
+    "workplace_injury": {
+      "name": "Workplace Injury / Accident",
+      "hindiName": "Kaam Mein Chot / Hadsa",
+      "description": "Kaam karte waqt chot lagi ya accident hua",
+      "severity": "critical",
+      "resolution_sla_days": 3,
+      "escalation_to": "Labour Commissioner + Police"
+    },
+    "unsafe_conditions": {
+      "name": "Unsafe Working Conditions",
+      "hindiName": "Asurashit Kaam Ka Mahaul",
+      "description": "Safety equipment nahi diya, khatarnak jagah pe kaam",
+      "severity": "high",
+      "resolution_sla_days": 5,
+      "escalation_to": "Factory Inspector / BOCW Board"
+    },
+    "wrongful_termination": {
+      "name": "Wrongful Termination",
+      "hindiName": "Galat Tarike Se Naukari Se Nikala",
+      "description": "Bina notice ya valid reason ke naukari se nikala",
+      "severity": "high",
+      "resolution_sla_days": 7,
+      "escalation_to": "Labour Court"
+    },
+    "overtime_not_paid": {
+      "name": "Overtime Not Paid",
+      "hindiName": "Overtime Ka Paisa Nahi Mila",
+      "description": "Extra ghante kaam kiya lekin overtime nahi diya",
+      "severity": "medium",
+      "resolution_sla_days": 7,
+      "escalation_to": "Labour Inspector"
+    },
+    "discrimination": {
+      "name": "Workplace Discrimination / Harassment",
+      "hindiName": "Bhedbhav ya Utpeedan",
+      "description": "Gender, caste, religion ke basis pe discrimination ya harassment",
+      "severity": "high",
+      "resolution_sla_days": 5,
+      "escalation_to": "Internal Complaints Committee / Women Helpline"
+    },
+    "child_labour": {
+      "name": "Child Labour Reporting",
+      "hindiName": "Bal Shram Ki Report",
+      "description": "Bacchon se kaam karwaya ja raha hai",
+      "severity": "critical",
+      "resolution_sla_days": 1,
+      "escalation_to": "Childline 1098 + Police"
+    },
+    "contractor_exploitation": {
+      "name": "Contractor Exploitation",
+      "hindiName": "Thekedaar Dwara Shoshan",
+      "description": "Thekedaar paisa kaat raha, kaam ki shart galat",
+      "severity": "high",
+      "resolution_sla_days": 7,
+      "escalation_to": "Labour Inspector + Principal Employer"
+    },
+    "no_id_card": {
+      "name": "No Identity Card / Registration Denied",
+      "hindiName": "Pehchaan Patra Nahi Diya",
+      "description": "e-Shram, BOCW ya koi bhi registration nahi ho pa raha",
+      "severity": "medium",
+      "resolution_sla_days": 10,
+      "escalation_to": "District Labour Office"
+    },
+    "other": {
+      "name": "Other Grievance",
+      "hindiName": "Anya Shikayat",
+      "description": "Koi aur samasya jo upar nahi hai",
+      "severity": "medium",
+      "resolution_sla_days": 10,
+      "escalation_to": "Labour Union Representative"
+    }
+  },
+  "labour_union_info": {
+    "name": "Nagrik Suvidha Mazdoor Union",
+    "contact_email": "union@nagriksuvidha.in",
+    "contact_phone": "1800-11-0039",
+    "whatsapp": "+919999999999",
+    "office_address": "Labour Union Office, Municipal Building, Mumbai 400001",
+    "working_hours": "Monday to Saturday, 10 AM to 6 PM",
+    "response_commitment": "Har grievance ka 48 ghante mein pehla response diya jayega",
+    "escalation_process": [
+      "Step 1: Grievance registered → Union Representative assigned",
+      "Step 2: Union rep employer se baat karega 48 ghante mein",
+      "Step 3: Agar resolve nahi hua to Labour Inspector ko complaint",
+      "Step 4: Labour Court mein case file — free legal aid milega"
+    ]
+  },
+  "emergency_helplines": {
+    "labour_helpline": { "number": "1800-11-0039", "name": "Labour Helpline (Toll-Free)" },
+    "women_helpline": { "number": "181", "name": "Women Helpline" },
+    "child_labour": { "number": "1098", "name": "Childline" },
+    "eshram": { "number": "14434", "name": "e-Shram Helpline" },
+    "police": { "number": "100", "name": "Police" },
+    "bocw_maharashtra": { "number": "1800-889-2816", "name": "Maharashtra BOCW Helpline" }
+  },
+  "common_queries": {
+    "wages_not_paid": {
+      "hindi": "Agar wages nahi mili to: 1) Pehle employer ko likha mein do. 2) Labour Inspector ko complaint karo — 1800-11-0039. 3) Shram Suvidha portal pe online complaint karo. 4) Labour Court mein case kar sakte ho — free legal aid milta hai.",
+      "english": "If wages not paid: 1) Give written notice to employer. 2) Complain to Labour Inspector — 1800-11-0039. 3) File online complaint on Shram Suvidha portal. 4) File case in Labour Court — free legal aid available."
+    },
+    "workplace_injury": {
+      "hindi": "Kaam mein chot lagi to: 1) Turant hospital jao — employer ka kharcha hai. 2) FIR karwao agar serious hai. 3) Labour Commissioner se Workmen's Compensation claim karo. 4) ESIC member ho to ESIC hospital mein free treatment milega.",
+      "english": "Workplace injury: 1) Go to hospital immediately — employer must pay. 2) File FIR if serious. 3) Claim Workmen's Compensation from Labour Commissioner. 4) If ESIC member, get free treatment at ESIC hospital."
+    },
+    "termination_rights": {
+      "hindi": "Naukari se nikala gaya to: 1) Notice period ka paisa milna chahiye. 2) 240 din kaam kiya hai to Retrenchment Compensation milega — 15 din ki salary per saal. 3) Gratuity milega agar 5 saal complete hain. 4) PF ka paisa nikal sakte hain.",
+      "english": "If terminated: 1) Notice period wages must be paid. 2) If worked 240 days, Retrenchment Compensation = 15 days salary per year of service. 3) Gratuity payable if 5 years completed. 4) PF can be withdrawn."
+    }
+  }
+}

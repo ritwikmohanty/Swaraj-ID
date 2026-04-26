@@ -1,0 +1,23 @@
+{
+  "name": "civic-voice-platform",
+  "version": "2.0.0",
+  "description": "Civic Voice Platform — Gateway + IVR Server + WhatsApp Server",
+  "private": true,
+  "scripts": {
+        "start": "concurrently --names gateway,ivr,whatsapp --prefix-colors cyan,yellow,green \"node gateway.js\" \"cd twillo && node server.js\" \"cd whatsapp && node server.js\"",
+    "dev": "concurrently --names gateway,ivr,whatsapp --prefix-colors cyan,yellow,green \"node gateway.js\" \"cd twillo && npx nodemon server.js\" \"cd whatsapp && npx nodemon server.js\"",
+    "gateway": "node gateway.js",
+    "ivr": "cd twillo && node server.js",
+    "whatsapp": "cd whatsapp && node server.js",
+    "install-all": "npm install && cd twillo && npm install && cd ../whatsapp && npm install",
+    "webhooks": "node update-twilio-webhooks.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "http-proxy-middleware": "^3.0.3",
+    "concurrently": "^9.1.2",
+    "cors": "^2.8.6",
+    "twilio": "^5.0.0"
+  }
+}

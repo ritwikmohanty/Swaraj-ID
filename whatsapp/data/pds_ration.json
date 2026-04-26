@@ -1,0 +1,86 @@
+{
+  "scheme_name": "Public Distribution System (PDS)",
+  "description": "Food security and ration entitlements under NFSA for Maharashtra",
+  "card_types": {
+    "AAY": {
+      "full_name": "Antyodaya Anna Yojana",
+      "color": "Yellow",
+      "entitlement": {
+        "rice": "35 kg per family per month at Rs 3/kg",
+        "wheat": "Included in 35 kg at Rs 2/kg",
+        "sugar": "1 kg per family per month at Rs 13.50/kg",
+        "kerosene": "As per state norms"
+      },
+      "target": "Poorest of poor households"
+    },
+    "PHH": {
+      "full_name": "Priority Household",
+      "color": "Saffron/Orange",
+      "entitlement": {
+        "rice": "5 kg per person per month at Rs 3/kg",
+        "wheat": "5 kg per person per month at Rs 2/kg",
+        "sugar": "As per availability",
+        "kerosene": "As per state norms"
+      },
+      "target": "Below poverty line families"
+    },
+    "APL": {
+      "full_name": "Above Poverty Line",
+      "color": "White",
+      "entitlement": {
+        "rice": "Based on availability",
+        "wheat": "Based on availability",
+        "sugar": "Not guaranteed",
+        "kerosene": "Limited"
+      },
+      "target": "Above poverty line but eligible"
+    }
+  },
+  "common_complaints": {
+    "short_quantity": {
+      "description": "FPS shop giving less quantity than entitled",
+      "action": "File complaint on grievance portal or call helpline",
+      "helpline": "1967 (Maharashtra PDS Helpline)",
+      "escalation": "District Supply Officer (DSO)"
+    },
+    "quality_issue": {
+      "description": "Poor quality grain/rice/wheat being distributed",
+      "action": "Collect sample, file complaint with photo evidence",
+      "helpline": "1967",
+      "escalation": "Tehsildar / District Supply Officer"
+    },
+    "shop_closed": {
+      "description": "FPS shop not opening on scheduled days",
+      "action": "Report to Taluka Supply Officer",
+      "helpline": "1967",
+      "escalation": "District Collector"
+    },
+    "name_missing": {
+      "description": "Name deleted or missing from ration card",
+      "action": "Apply at Tehsil office with Aadhaar and proof of residence",
+      "helpline": "1800-22-4950 (Toll Free)",
+      "escalation": "District Supply Officer"
+    },
+    "new_card": {
+      "description": "Need to apply for new ration card",
+      "action": "Apply online at mahafood.gov.in or at Tehsil office",
+      "documents": ["Aadhaar Card", "Address Proof", "Income Certificate", "Family details", "Passport photo"],
+      "helpline": "1800-22-4950"
+    },
+    "aadhaar_linking": {
+      "description": "Ration card not linked with Aadhaar",
+      "action": "Visit FPS shop or Tehsil office with Aadhaar + ration card",
+      "helpline": "1947 (Aadhaar Helpline)",
+      "escalation": "Tehsildar"
+    }
+  },
+  "fps_complaint_template": {
+    "subject": "Complaint against Fair Price Shop",
+    "body_template": "To, The District Supply Officer, {district}. I, {complainant_name}, holding ration card number {card_number} ({card_type}), registered at FPS {fps_name} (License No: {fps_license}), wish to report: {complaint_description}. Date of incident: {date}. I request immediate investigation and action. Contact: {phone_number}."
+  },
+  "important_links": {
+    "grievance_portal": "https://mahafood.gov.in",
+    "rc_status": "https://rcms.mahafood.gov.in",
+    "helpline": "1967"
+  }
+}

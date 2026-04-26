@@ -1,0 +1,283 @@
+{
+  "labour_acts": {
+    "minimum_wages_act": {
+      "name": "Minimum Wages Act, 1948",
+      "hindiName": "Nyuntam Vetan Adhiniyam",
+      "description": "Ensures every worker gets minimum wage as per state notification",
+      "key_rights": [
+        "Har mazdoor ko kam se kam minimum wage milna chahiye",
+        "State government har saal minimum wage fix karti hai",
+        "Agar employer minimum wage nahi deta to FIR kar sakte hain",
+        "Overtime ke liye double wage milna chahiye"
+      ],
+      "current_rates": {
+        "maharashtra_unskilled": "₹536/day (Zone I), ₹486/day (Zone II), ₹446/day (Zone III)",
+        "central_minimum": "₹178/day (as per Central advisory)"
+      },
+      "complaint_helpline": "1800-11-0039",
+      "complaint_portal": "https://shramsuvidha.gov.in"
+    },
+    "payment_of_wages_act": {
+      "name": "Payment of Wages Act, 1936",
+      "hindiName": "Vetan Bhugtan Adhiniyam",
+      "description": "Ensures timely payment of wages without unauthorized deductions",
+      "key_rights": [
+        "Wages mahine ki 7 tarikh tak milne chahiye (1000 se kam workers wali jagah pe 10 tak)",
+        "Employer illegally wages nahi kaat sakta",
+        "Wage slip milni chahiye har mahine",
+        "Agar wages nahi milti to Labour Inspector ko complaint kar sakte hain"
+      ],
+      "complaint_helpline": "1800-11-0039"
+    },
+    "equal_remuneration_act": {
+      "name": "Equal Remuneration Act, 1976",
+      "hindiName": "Saman Parishramic Adhiniyam",
+      "description": "Equal pay for equal work regardless of gender",
+      "key_rights": [
+        "Aurat aur aadmi ko ek hi kaam ke liye barabar paisa milna chahiye",
+        "Recruitment mein gender discrimination nahi ho sakta",
+        "Violation pe employer ko 10,000 fine aur jail ho sakti hai"
+      ]
+    },
+    "workmen_compensation_act": {
+      "name": "Workmen's Compensation Act, 1923",
+      "hindiName": "Kaamgar Muavza Adhiniyam",
+      "description": "Compensation for workplace injuries and accidents",
+      "key_rights": [
+        "Kaam ke dauraan chot lagne pe employer ko muavza dena padega",
+        "Maut hone pe dependent ko minimum ₹1,20,000 milega",
+        "Permanent disability pe bhi full compensation milega",
+        "Employer ke paas insurance hona chahiye workers ke liye"
+      ],
+      "claim_process": "Labour Commissioner office mein Form C bharo"
+    },
+    "building_construction_workers_act": {
+      "name": "Building & Other Construction Workers Act, 1996",
+      "hindiName": "Bhavan Nirman Shramik Adhiniyam",
+      "description": "Welfare and safety of construction workers",
+      "key_rights": [
+        "Construction workers ko welfare board mein register hona chahiye",
+        "Registration ke baad pension, education grant, maternity benefit milta hai",
+        "Safety equipment employer ko dena padega — helmet, boots, harness",
+        "Construction site pe first-aid aur drinking water zaroori hai",
+        "Child labour (14 saal se kam) strictly banned hai"
+      ],
+      "registration_portal": "https://bocw.nic.in",
+      "maharashtra_welfare_board": "https://mahabocw.in"
+    },
+    "contract_labour_act": {
+      "name": "Contract Labour (Regulation & Abolition) Act, 1970",
+      "hindiName": "Thekedar Shramik Adhiniyam",
+      "description": "Protection of workers employed through contractors",
+      "key_rights": [
+        "Contractor ke through kaam karte ho to bhi principal employer zimmedar hai",
+        "Canteen, rest room, first-aid milna chahiye 20 se zyada workers hone pe",
+        "Wages contractor se nahi mile to principal employer se maang sakte ho",
+        "Contractor ka licence hona zaroori hai"
+      ]
+    },
+    "interstate_migrant_workers_act": {
+      "name": "Inter-State Migrant Workers Act, 1979",
+      "hindiName": "Antarrajya Pravasi Shramik Adhiniyam",
+      "description": "Protection of workers migrating between states",
+      "key_rights": [
+        "Doosre state mein kaam karte ho to displacement allowance milna chahiye",
+        "Journey allowance employer dega — aane aur jaane dono ka",
+        "Equal wages milni chahiye jo us state ke workers ko milti hai",
+        "Medical facilities free milni chahiye"
+      ]
+    },
+    "social_security_code_2020": {
+      "name": "Social Security Code, 2020",
+      "hindiName": "Samajik Suraksha Sanhita 2020",
+      "description": "New consolidated labour law for social security of all workers",
+      "key_rights": [
+        "Gig workers aur platform workers bhi ab covered hain",
+        "Unorganized workers ke liye National Social Security Board banega",
+        "Gratuity, PF, maternity benefit, disability cover sabke liye",
+        "e-Shram registration se sab schemes ka benefit milega"
+      ]
+    },
+    "child_labour_act": {
+      "name": "Child & Adolescent Labour Act, 1986 (Amended 2016)",
+      "hindiName": "Bal Shram Adhiniyam",
+      "description": "Prohibition of child labour and protection of adolescent workers",
+      "key_rights": [
+        "14 saal se chote bachche se koi bhi kaam karana kanoon ke khilaf hai",
+        "14-18 saal ke bachche sirf non-hazardous kaam kar sakte hain",
+        "Violation pe 6 mahine se 2 saal jail aur fine",
+        "Childline helpline: 1098"
+      ],
+      "helpline": "1098"
+    }
+  },
+  "insurance_schemes": {
+    "pmsby": {
+      "name": "Pradhan Mantri Suraksha Bima Yojana (PMSBY)",
+      "hindiName": "Pradhan Mantri Suraksha Bima Yojana",
+      "premium": "₹20 per year (sirf 20 rupaye saal ka)",
+      "coverage": {
+        "accidental_death": "₹2,00,000",
+        "permanent_total_disability": "₹2,00,000",
+        "permanent_partial_disability": "₹1,00,000"
+      },
+      "eligibility": "18-70 saal, savings bank account holder, Aadhaar linked",
+      "enrollment": "Bank jaake form bharo ya online — SBI, PNB, any bank",
+      "helpline": "1800-180-1111 / 1800-110-001",
+      "website": "https://jansuraksha.gov.in",
+      "key_points": [
+        "Sirf ₹20 saal ka — auto debit hota hai bank account se",
+        "Accident mein death ya disability pe ₹2 lakh milta hai",
+        "Kisi bhi bank mein form milta hai — free hai",
+        "1 June se 31 May tak valid hota hai har saal"
+      ]
+    },
+    "pmjjby": {
+      "name": "Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY)",
+      "hindiName": "Pradhan Mantri Jeevan Jyoti Bima Yojana",
+      "premium": "₹436 per year",
+      "coverage": {
+        "death_any_cause": "₹2,00,000"
+      },
+      "eligibility": "18-55 saal, savings bank account, Aadhaar linked",
+      "enrollment": "Bank branch mein form bharo",
+      "helpline": "1800-180-1111 / 1800-110-001",
+      "website": "https://jansuraksha.gov.in",
+      "key_points": [
+        "₹436 saal ka — kisi bhi karan se death pe ₹2 lakh milta hai",
+        "Sirf Aadhaar aur bank account chahiye",
+        "Claim nominee ko milta hai — family secure rehti hai",
+        "1 June se 31 May tak valid, auto-renewal hota hai"
+      ]
+    },
+    "eshram_insurance": {
+      "name": "e-Shram Card Insurance (PMSBY bundled)",
+      "hindiName": "e-Shram Card Bima",
+      "premium": "FREE (Government pays)",
+      "coverage": {
+        "accidental_death": "₹2,00,000",
+        "permanent_disability": "₹2,00,000",
+        "partial_disability": "₹1,00,000"
+      },
+      "eligibility": "16-59 saal, unorganized sector worker, e-Shram registered",
+      "enrollment": "e-Shram portal pe register karo — free hai",
+      "website": "https://eshram.gov.in",
+      "helpline": "14434",
+      "key_points": [
+        "e-Shram card banate hi ₹2 lakh ka free accident insurance milta hai",
+        "Koi premium nahi dena — government deti hai",
+        "Online register karo: eshram.gov.in ya CSC centre jao",
+        "Aadhaar aur mobile number chahiye bas"
+      ]
+    },
+    "ayushman_bharat": {
+      "name": "Ayushman Bharat - PMJAY",
+      "hindiName": "Ayushman Bharat - Jan Arogya Yojana",
+      "premium": "FREE (Government funded)",
+      "coverage": {
+        "health_cover": "₹5,00,000 per family per year"
+      },
+      "eligibility": "SECC 2011 data based, e-Shram registered workers eligible",
+      "enrollment": "CSC centre ya Ayushman Bharat website pe check karo",
+      "website": "https://pmjay.gov.in",
+      "helpline": "14555",
+      "key_points": [
+        "₹5 lakh tak ka free health insurance per family per year",
+        "Empanelled hospitals mein cashless treatment milta hai",
+        "1,500+ medical packages covered — surgery, daycare sab",
+        "mera.pmjay.gov.in pe eligibility check karo"
+      ]
+    },
+    "esic": {
+      "name": "Employee's State Insurance (ESI)",
+      "hindiName": "Karmachari Rajya Bima",
+      "premium": "Employee: 0.75% of wages, Employer: 3.25%",
+      "coverage": {
+        "medical": "Full medical care for worker and family",
+        "sickness": "70% of wages during sickness",
+        "maternity": "Full wages for 26 weeks",
+        "disability": "90% of wages during disability",
+        "death": "Dependent's benefit — 90% of wages as monthly pension"
+      },
+      "eligibility": "Monthly wages ₹21,000 se kam, 10+ employees wali factory/establishment",
+      "website": "https://esic.gov.in",
+      "helpline": "1800-11-2526",
+      "key_points": [
+        "Employer ka ESI contribution dena zaroori hai — agar nahi de raha to complaint karo",
+        "Worker aur family ko free medical treatment milta hai ESIC hospitals mein",
+        "Maternity pe 26 weeks ki full salary milti hai",
+        "Kaam mein injury pe 90% salary milti hai jab tak theek nahi hote"
+      ]
+    },
+    "bocw_welfare": {
+      "name": "Building & Construction Workers Welfare Fund",
+      "hindiName": "Bhavan Nirman Shramik Kalyan Kosh",
+      "premium": "₹25-100 registration fee (one time)",
+      "coverage": {
+        "accidental_death": "₹2,00,000 - ₹5,00,000",
+        "natural_death": "₹1,00,000 - ₹2,00,000",
+        "permanent_disability": "₹2,00,000",
+        "children_education": "₹5,000 - ₹25,000 per year per child",
+        "maternity_benefit": "₹15,000 - ₹30,000",
+        "pension": "₹2,000 - ₹5,000 per month after 60"
+      },
+      "eligibility": "90 din se zyada construction work kiya ho, 18-60 saal",
+      "enrollment": "State Labour Welfare Board mein register karo",
+      "maharashtra_portal": "https://mahabocw.in",
+      "key_points": [
+        "Construction worker ho to yeh registration zaroor karwao",
+        "Sirf ₹25-100 mein registration — bahut saare benefits milte hain",
+        "Bacchon ki padhai, beti ki shaadi, pension — sab covered hai",
+        "90 din ka work certificate ya contractor ka letter chahiye"
+      ]
+    }
+  },
+  "private_insurance_links": {
+    "acko": {
+      "name": "ACKO Insurance",
+      "health_url": "https://www.acko.com/health-insurance/",
+      "accident_url": "https://www.acko.com/personal-accident-insurance/",
+      "premium_range": "₹200-500/month for basic health cover"
+    },
+    "digit": {
+      "name": "Go Digit Insurance",
+      "health_url": "https://www.godigit.com/health-insurance",
+      "accident_url": "https://www.godigit.com/personal-accident-insurance",
+      "premium_range": "₹300-600/month for health cover"
+    },
+    "policybazaar": {
+      "name": "PolicyBazaar (Compare & Buy)",
+      "url": "https://www.policybazaar.com/health-insurance/health-insurance-india/",
+      "description": "Compare multiple insurers — best for finding cheapest plan"
+    }
+  },
+  "emergency_helplines": {
+    "labour_helpline": { "number": "1800-11-0039", "name": "Labour Helpline (Toll-Free)" },
+    "women_helpline": { "number": "181", "name": "Women Helpline" },
+    "child_labour": { "number": "1098", "name": "Childline" },
+    "eshram": { "number": "14434", "name": "e-Shram Helpline" },
+    "ayushman": { "number": "14555", "name": "Ayushman Bharat Helpline" },
+    "pmsby_pmjjby": { "number": "1800-180-1111", "name": "Jan Suraksha Helpline" },
+    "esic": { "number": "1800-11-2526", "name": "ESIC Helpline" },
+    "police": { "number": "100", "name": "Police" },
+    "bocw_maharashtra": { "number": "1800-889-2816", "name": "Maharashtra BOCW Helpline" }
+  },
+  "common_queries": {
+    "wages_not_paid": {
+      "hindi": "Agar wages nahi mili to: 1) Pehle employer ko likha mein do. 2) Labour Inspector ko complaint karo — 1800-11-0039. 3) Shram Suvidha portal pe online complaint karo. 4) Labour Court mein case kar sakte ho — free legal aid milta hai.",
+      "english": "If wages not paid: 1) Give written notice to employer. 2) Complain to Labour Inspector — 1800-11-0039. 3) File online complaint on Shram Suvidha portal. 4) File case in Labour Court — free legal aid available."
+    },
+    "workplace_injury": {
+      "hindi": "Kaam mein chot lagi to: 1) Turant hospital jao — employer ka kharcha hai. 2) FIR karwao agar serious hai. 3) Labour Commissioner se Workmen's Compensation claim karo. 4) ESIC member ho to ESIC hospital mein free treatment milega.",
+      "english": "Workplace injury: 1) Go to hospital immediately — employer must pay. 2) File FIR if serious. 3) Claim Workmen's Compensation from Labour Commissioner. 4) If ESIC member, get free treatment at ESIC hospital."
+    },
+    "termination_rights": {
+      "hindi": "Naukari se nikala gaya to: 1) Notice period ka paisa milna chahiye. 2) 240 din kaam kiya hai to Retrenchment Compensation milega — 15 din ki salary per saal. 3) Gratuity milega agar 5 saal complete hain. 4) PF ka paisa nikal sakte hain.",
+      "english": "If terminated: 1) Notice period wages must be paid. 2) If worked 240 days, Retrenchment Compensation = 15 days salary per year of service. 3) Gratuity payable if 5 years completed. 4) PF can be withdrawn."
+    },
+    "how_to_get_insured": {
+      "hindi": "Insurance lene ke 3 tarike: 1) e-Shram card banao — FREE ₹2 lakh accident cover milega. 2) Bank jao aur PMSBY form bharo — ₹20 mein ₹2 lakh. 3) PMJJBY bhi bharo — ₹436 mein ₹2 lakh life cover. Total sirf ₹456 mein ₹6 lakh ka cover mil jayega!",
+      "english": "3 ways to get insured: 1) Register on e-Shram — FREE ₹2 lakh accident cover. 2) Fill PMSBY form at bank — ₹20 for ₹2 lakh. 3) Fill PMJJBY too — ₹436 for ₹2 lakh life cover. Total just ₹456 for ₹6 lakh coverage!"
+    }
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "thresholds": {
+    "temperature": {
+      "YELLOW": 38,
+      "ORANGE": 41,
+      "RED": 44
+    },
+    "humidity_heat_index_trigger": 70,
+    "aqi": {
+      "hazardous": 200,
+      "veryUnhealthy": 150
+    },
+    "uv": 8
+  },
+  "alertTemplates": {
+    "YELLOW": "⚠️ Aaj garmi zyada hai ({temp}°C). Baar baar paani piyo. Dopahar 12-3 baje dhoop mein kaam kam karo.",
+    "ORANGE": "🟠 Khabardar — aaj bahut tez garmi hai ({temp}°C). Har ghante mein chhaon mein baitho. Chakkar aaye toh kaam band karo.",
+    "RED": "🔴 ALERT: Aaj life-threatening garmi hai ({temp}°C). Agar contractor ne dopahar mein kaam karaya aur aap beemar pade, yeh Labour Code violation hai. 'Safety check' bhejo abhi.",
+    "AQI_HIGH": "🌫️ Aaj hawa bahut kharaab hai (AQI: {aqi}). Mask pehno. Zyada mehnat wala kaam avoid karo.",
+    "UV_HIGH": "☀️ Dopahar mein UV bahut tez hai. Topi/kapda sar pe rakho. 12-3 baje seedha dhoop mein mat kaam karo."
+  },
+  "emergencyNumbers": {
+    "ambulance": "108",
+    "bocw_helpline": "1800-11-6090",
+    "police": "100",
+    "labour_helpline": "14434"
+  },
+  "clinics": [
+    { "name": "KEM Hospital", "address": "Acharya Donde Marg, Parel", "lat": 19.0003, "lng": 72.8416, "phone": "022-24136051", "zone": "South Mumbai", "type": "Municipal" },
+    { "name": "Sion Hospital", "address": "Sion, Mumbai", "lat": 19.0401, "lng": 72.8628, "phone": "022-24076381", "zone": "Central Mumbai", "type": "Municipal" },
+    { "name": "Nair Hospital", "address": "Mumbai Central", "lat": 18.9795, "lng": 72.8239, "phone": "022-23027067", "zone": "South Mumbai", "type": "Municipal" },
+    { "name": "Cooper Hospital", "address": "Juhu, Vile Parle", "lat": 19.1043, "lng": 72.8479, "phone": "022-26207254", "zone": "Western Mumbai", "type": "Municipal" },
+    { "name": "Rajawadi Hospital", "address": "Ghatkopar East", "lat": 19.0868, "lng": 72.9081, "phone": "022-25063636", "zone": "Eastern Mumbai", "type": "Municipal" },
+    { "name": "ESIS Hospital Andheri", "address": "Andheri East", "lat": 19.1197, "lng": 72.8567, "phone": "022-26831027", "zone": "Western Mumbai", "type": "ESIS" },
+    { "name": "ESIS Hospital Worli", "address": "Worli Naka", "lat": 19.0154, "lng": 72.8196, "phone": "022-24934281", "zone": "South Mumbai", "type": "ESIS" },
+    { "name": "JJ Hospital", "address": "Byculla, Mumbai", "lat": 18.9627, "lng": 72.8334, "phone": "022-23735555", "zone": "South Mumbai", "type": "Government" },
+    { "name": "Bhabha Hospital", "address": "Bandra West", "lat": 19.0607, "lng": 72.8362, "phone": "022-26422303", "zone": "Western Mumbai", "type": "Municipal" },
+    { "name": "Shatabdi Hospital", "address": "Govandi, Mumbai", "lat": 19.0553, "lng": 72.9192, "phone": "022-25563092", "zone": "Eastern Mumbai", "type": "Municipal" },
+    { "name": "Pandit Madan Mohan Malviya Hospital", "address": "Malad West", "lat": 19.1860, "lng": 72.8485, "phone": "022-28812651", "zone": "Western Mumbai", "type": "Municipal" },
+    { "name": "ESIS Hospital Mulund", "address": "Mulund West", "lat": 19.1707, "lng": 72.9464, "phone": "022-25631066", "zone": "Eastern Mumbai", "type": "ESIS" },
+    { "name": "Dr. Babasaheb Ambedkar Hospital", "address": "Kandivali West", "lat": 19.2040, "lng": 72.8497, "phone": "022-28682614", "zone": "Western Mumbai", "type": "Municipal" },
+    { "name": "Bhagwati Hospital", "address": "Borivali West", "lat": 19.2288, "lng": 72.8544, "phone": "022-28090843", "zone": "Western Mumbai", "type": "Municipal" },
+    { "name": "MT Agarwal Hospital", "address": "Mulund", "lat": 19.1687, "lng": 72.9502, "phone": "022-25633595", "zone": "Eastern Mumbai", "type": "Municipal" }
+  ],
+  "bocwOffices": [
+    { "name": "BOCW Board Mumbai (South)", "address": "Worli, Mumbai 400018", "phone": "022-24934000", "zone": "South Mumbai" },
+    { "name": "BOCW Board Mumbai (Suburban)", "address": "Bandra East, Mumbai 400051", "phone": "022-26557000", "zone": "Western Mumbai" },
+    { "name": "BOCW Board Thane", "address": "Thane West 400601", "phone": "022-25341000", "zone": "Eastern Mumbai" }
+  ],
+  "ppeChecklist": [
+    { "id": "helmet", "question": "Helmet pehna hai?", "critical": true },
+    { "id": "harness", "question": "Harness ya safety belt hai?", "critical": true },
+    { "id": "footwear", "question": "Proper footwear (shoes/boots) hai?", "critical": false },
+    { "id": "water_firstaid", "question": "Paas mein paani aur first aid kit hai?", "critical": false },
+    { "id": "unsafe_structure", "question": "Aaj koi unsafe structure ya wire dekhi?", "critical": true, "invertLogic": true }
+  ],
+  "healthCalendar": {
+    "monsoon": {
+      "months": [6, 7, 8, 9],
+      "tips": [
+        "Baarish ke paani mein kaam karte waqt plastic ke joote pehno. Malaria se bachne ke liye machardani lagao.",
+        "Kharoche ya chot lage toh turant saaf karo — monsoon mein infection jaldi hota hai.",
+        "ORS ka packet apne paas rakho — diarrhea ya loose motion ho toh turant piyo.",
+        "Dengue se bachne ke liye — cooler ka paani roz badlo, aas paas paani jama na hone do."
+      ]
+    },
+    "summer": {
+      "months": [3, 4, 5, 6],
+      "tips": [
+        "Har 30 minute mein paani piyo — pyaas na lage tab bhi. Chai aur cold drink se mat bujhao.",
+        "Dopahar 12-3 baje seedha dhoop mein kaam mat karo. Topi aur wet towel sar pe rakho.",
+        "Agar chakkar aaye, ulti jaisa lage — turant chhaon mein jao. Yeh heat stroke ka sign hai.",
+        "Aaj ek kaam karo — apne paas ORS ka packet rakho. Garmi mein sabse zaroori dawai yahi hai."
+      ]
+    },
+    "winter": {
+      "months": [11, 12, 1, 2],
+      "tips": [
+        "Subah ki dhund mein kaam karte waqt mask pehno — saans ki bimari se bachoge.",
+        "Raat ko jacket aur topi pehno — site pe sardi mein beemar mat pado.",
+        "Agar khansi ya bukhar 3 din se zyada ho toh nearest clinic jao — delay mat karo.",
+        "Haath dhona sabse zaroori hai — khaana khaane se pehle aur toilet ke baad."
+      ]
+    }
+  },
+  "incidentTypes": [
+    { "id": "fall", "keywords": ["gira", "gir gaya", "fell", "fall", "upar se"], "label": "Fall / Girna" },
+    { "id": "electrocution", "keywords": ["current", "bijli", "shock", "electric"], "label": "Electric Shock" },
+    { "id": "collapse", "keywords": ["gir gayi", "collapse", "deewar", "wall", "ceiling", "chhat"], "label": "Structure Collapse" },
+    { "id": "machinery", "keywords": ["machine", "crane", "mixer", "cutter", "equipment"], "label": "Machinery Accident" },
+    { "id": "heat_exhaustion", "keywords": ["garmi", "heat", "behosh", "chakkar", "heatstroke"], "label": "Heat Exhaustion" },
+    { "id": "chemical", "keywords": ["chemical", "acid", "paint", "fumes", "gas"], "label": "Chemical Exposure" },
+    { "id": "other", "keywords": [], "label": "Other" }
+  ],
+  "mockWeather": {
+    "temp": 43,
+    "humidity": 72,
+    "aqi": 165,
+    "uv": 9,
+    "description": "Hazy sunshine, extreme heat",
+    "city": "Mumbai"
+  }
+}
